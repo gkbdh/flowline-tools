@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Flowline Tools baut interne Sales-Tools für technische Produkte, nah an echten Verkaufsgesprächen und bereit zum Weiterbauen."
+      data-i18n-attr="content:meta.description"
+    />
+    <title data-i18n="meta.title">Flowline Tools - Interne Sales-Tools für technische Produkte</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-reveal>
+      <a class="brand" href="#top" aria-label="Flowline Tools home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Flowline Tools</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#tools" data-i18n="nav.tools">Tools</a>
+        <a href="#process" data-i18n="nav.process">Prozess</a>
+        <a href="#growth" data-i18n="nav.growth">Wachstum</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" aria-label="Switch language">
+          <span data-lang-label>EN</span>
+        </button>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/sales-system-interface.svg"
+            alt=""
+            width="1600"
+            height="1000"
+          />
+        </div>
+
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-copy" data-reveal>
+          <div class="hero-mini-tool" aria-hidden="true">
+            <div class="mini-tool-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="mini-tool-body">
+              <div class="mini-panel mini-panel-primary">
+                <span></span>
+                <strong></strong>
+                <i></i>
+              </div>
+              <div class="mini-stack">
+                <span class="is-good"></span>
+                <span></span>
+                <span class="is-warn"></span>
+              </div>
+              <div class="mini-product">
+                <span class="mini-rail"></span>
+                <span class="mini-module one"></span>
+                <span class="mini-module two"></span>
+                <span class="mini-module three"></span>
+                <span class="mini-base"></span>
+              </div>
+              <div class="mini-table">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Kleines Tooling-Studio / gebaut von Rob</p>
+          <h1 id="hero-title" data-i18n="hero.title">Interne Sales-Tools für technische Produkte</h1>
+          <p class="hero-text" data-i18n="hero.body">
+            Für Sales-Teams mit 3-20 Personen, die erklärungsbedürftige Produkte
+            verkaufen und im Kundengespräch weniger zwischen PDFs, Preislisten,
+            Specs, Excel-Logik und Rückfragen an die Technik springen wollen.
+          </p>
+          <p class="hero-text secondary-text" data-i18n="hero.body2">
+            In 2-4 Wochen entsteht ein erstes internes Werkzeug: Konfigurator,
+            Gesprächsleitfaden, Fit-Check, Zubehörlogik oder Angebotsvorbereitung.
+            Nah an eurem Sales-Alltag gebaut und sauber genug zum Weiterführen.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#sprint" data-i18n="hero.primary">Sales Tool Sprint ansehen</a>
+            <a class="button secondary" href="#process" data-i18n="hero.secondary">Prozess verstehen</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="tool-index" aria-label="Core sales system modules">
+        <div class="tool-index-inner">
+          <p data-i18n="index.label">Für technische Sales-Teams, Hersteller und spezialisierte Händler</p>
+          <div class="tool-index-grid">
+            <a href="#visual-configuration" data-i18n="index.visual">Visualisierung</a>
+            <a href="#guided-sales" data-i18n="index.guide">Geführte Gespräche</a>
+            <a href="#fit-validation" data-i18n="index.validation">Technische Prüfung</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section friction" id="friction" aria-labelledby="friction-title">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow" data-i18n="friction.eyebrow">Wo es hakt</p>
+          <h2 id="friction-title" data-i18n="friction.title">Sales hält zu viele Produktdetails gleichzeitig offen.</h2>
+          <p data-i18n="friction.body">
+            Bei technischen Produkten läuft im Gespräch immer Produktlogik mit:
+            Varianten, Zubehör, Maße, Lieferfähigkeit, Preisregeln und Freigaben.
+            Viel davon liegt heute in Erfahrung, Tabellen und Rückfragen.
+          </p>
+        </div>
+
+        <div class="friction-grid" data-reveal>
+          <article class="friction-card">
+            <span>01</span>
+            <h3 data-i18n="friction.card1.title">Produktlogik steckt in Erfahrung</h3>
+            <p data-i18n="friction.card1.body">
+              Erfahrene Agents wissen, welche Kombinationen funktionieren. Neue Teammitglieder müssen sich dieses Wissen mühsam holen.
+            </p>
+          </article>
+          <article class="friction-card">
+            <span>02</span>
+            <h3 data-i18n="friction.card2.title">Informationen liegen verstreut</h3>
+            <p data-i18n="friction.card2.body">
+              PDF, Excel, CAD-Screenshot, CRM-Notiz und aktuelle Preisliste erzählen selten dieselbe Geschichte.
+            </p>
+          </article>
+          <article class="friction-card">
+            <span>03</span>
+            <h3 data-i18n="friction.card3.title">Kleine Unsicherheiten bremsen Angebote</h3>
+            <p data-i18n="friction.card3.body">
+              Ein ungeklärtes Maß, eine Option oder eine Freigabe kann aus einem fast fertigen Angebot einen internen Loop machen.
+            </p>
+          </article>
+          <article class="friction-card">
+            <span>04</span>
+            <h3 data-i18n="friction.card4.title">Systeme helfen oft zu spät</h3>
+            <p data-i18n="friction.card4.body">
+              CRM und ERP speichern den Stand. Im Live-Gespräch braucht Sales aber Entscheidungshilfe, nicht nur Ablage.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section signal-load" id="signal-load" aria-labelledby="signal-load-title">
+        <div class="section-heading compact" data-reveal>
+          <p class="eyebrow" data-i18n="signal.eyebrow">Was parallel läuft</p>
+          <h2 id="signal-load-title" data-i18n="signal.title">Im Gespräch ist selten nur eine Frage offen.</h2>
+          <p data-i18n="signal.body">
+            Ein starker Sales-Agent hört dem Kunden zu und hält gleichzeitig Produktlogik,
+            Varianten, Ausnahmen, Preise und Lieferfähigkeit im Blick. Jedes Signal
+            ist für sich gut erklärbar. Zusammen entsteht operative Reibung.
+          </p>
+        </div>
+
+        <div class="signal-board" data-reveal aria-label="Animierte Übersicht typischer Sales-Signale">
+          <div class="signal-center">
+            <span data-i18n="signal.center.label">Live Kundengespräch</span>
+            <strong data-i18n="signal.center.title">Variante fast passend</strong>
+            <p data-i18n="signal.center.body">
+              Sales braucht jetzt klare nächste Schritte, nicht fünf offene Tabellen.
+            </p>
+          </div>
+
+          <article class="signal-card signal-card-a">
+            <span data-i18n="signal.card1.label">Kompatibilität</span>
+            <strong data-i18n="signal.card1.title">Zubehör nur mit verstärktem Rahmen</strong>
+            <p data-i18n="signal.card1.body">Sonst kippt ein sauberes Upsell-Signal in eine technische Ausnahme.</p>
+          </article>
+          <article class="signal-card signal-card-b">
+            <span data-i18n="signal.card2.label">Platz vor Ort</span>
+            <strong data-i18n="signal.card2.title">Linker Servicezugang braucht 860 mm</strong>
+            <p data-i18n="signal.card2.body">Für Sales reicht “passt / klären”, die Maße bleiben im Hintergrund.</p>
+          </article>
+          <article class="signal-card signal-card-c">
+            <span data-i18n="signal.card3.label">Lieferfenster</span>
+            <strong data-i18n="signal.card3.title">Sensor-Kit verschiebt den Termin</strong>
+            <p data-i18n="signal.card3.body">Eine kleine Option kann aus sechs Wochen plötzlich neun machen.</p>
+          </article>
+          <article class="signal-card signal-card-d">
+            <span data-i18n="signal.card4.label">Preislogik</span>
+            <strong data-i18n="signal.card4.title">Staffelpreis greift erst ab 12 Einheiten</strong>
+            <p data-i18n="signal.card4.body">Aber nur bei Standardfinish und ohne Sonderfreigabe.</p>
+          </article>
+          <article class="signal-card signal-card-e">
+            <span data-i18n="signal.card5.label">Freigabe</span>
+            <strong data-i18n="signal.card5.title">MedTech-Variante braucht Dokumentation</strong>
+            <p data-i18n="signal.card5.body">Nicht blockieren, aber sauber als nächster Schritt markieren.</p>
+          </article>
+          <article class="signal-card signal-card-f">
+            <span data-i18n="signal.card6.label">CRM / Angebot</span>
+            <strong data-i18n="signal.card6.title">Rabattregel passt nicht zur Konfiguration</strong>
+            <p data-i18n="signal.card6.body">Der Deal wirkt fertig, bis Kondition und Produktstand auseinanderlaufen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow" data-i18n="process.eyebrow">Arbeitsweise</p>
+          <h2 id="process-title" data-i18n="process.title">Erst den Verkaufsalltag verstehen. Dann ein Werkzeug bauen.</h2>
+          <p data-i18n="process.body">
+            Ich starte nicht mit einem Feature-Katalog. Das erste Tool entsteht aus
+            Interviews, echten Sales-Situationen und kurzen Feedback-Loops mit den
+            Menschen, die täglich mit Kunden sprechen.
+          </p>
+        </div>
+
+        <div class="process-flow" data-reveal>
+          <article class="process-step">
+            <span>01</span>
+            <h3 data-i18n="process.step1.title">Zuhören</h3>
+            <p data-i18n="process.step1.body">
+              Interviews mit Sales, Technik und den Menschen, die die Produktlogik wirklich kennen.
+            </p>
+          </article>
+          <article class="process-step">
+            <span>02</span>
+            <h3 data-i18n="process.step2.title">Reibung finden</h3>
+            <p data-i18n="process.step2.body">
+              Wir wählen einen Moment, der im Verkauf immer wieder Zeit kostet.
+            </p>
+          </article>
+          <article class="process-step">
+            <span>03</span>
+            <h3 data-i18n="process.step3.title">Erstes Tool bauen</h3>
+            <p data-i18n="process.step3.body">
+              Ein fokussiertes internes Werkzeug für einen Produktbereich oder Sales-Use-Case.
+            </p>
+          </article>
+          <article class="process-step">
+            <span>04</span>
+            <h3 data-i18n="process.step4.title">Mit Sales testen</h3>
+            <p data-i18n="process.step4.body">
+              Kurze Feedback-Loops, echte Gespräche, schnelle Anpassungen.
+            </p>
+          </article>
+          <article class="process-step">
+            <span>05</span>
+            <h3 data-i18n="process.step5.title">Weiterbauen</h3>
+            <p data-i18n="process.step5.body">
+              Was im Alltag trägt, wird sauberer, wiederverwendbar und anschlussfähig für weitere Produkte oder Systeme.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section tools" id="tools" aria-labelledby="tools-title">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow" data-i18n="tools.eyebrow">Modulare Tools</p>
+          <h2 id="tools-title" data-i18n="tools.title">Kleine Werkzeuge für die Momente, in denen Sales sonst improvisiert.</h2>
+          <p data-i18n="tools.body">
+            Nicht jedes Unternehmen braucht eine neue Plattform. Oft reicht ein
+            präzises internes Modul, das Produktlogik, Kundensituation und nächste
+            Schritte im Gespräch zusammenbringt.
+          </p>
+        </div>
+
+        <article class="tool-block" id="visual-configuration" data-reveal>
+          <div class="tool-copy">
+            <span class="tool-number">01</span>
+            <h3 data-i18n="tool.visual.title">Visuelle Konfiguration</h3>
+            <p data-i18n="tool.visual.body">
+              Produktvarianten, Module und Optionen werden im Gespräch greifbar.
+              Sales kann zeigen, was möglich ist, ohne Abhängigkeiten aus dem Kopf
+              rekonstruieren zu müssen.
+            </p>
+            <ul class="clean-list">
+              <li data-i18n="tool.visual.li1">Varianten, Zubehör, Erweiterungen und Ausstattungen sichtbar machen</li>
+              <li data-i18n="tool.visual.li2">Ungültige Kombinationen früh ausblenden</li>
+              <li data-i18n="tool.visual.li3">Konfiguration mit Metadaten für Angebot, Handoff oder CRM-Anbindung vorbereiten</li>
+            </ul>
+          </div>
+
+          <div class="tool-screen visual-screen" aria-label="Visual configuration interface preview">
+            <div class="screen-toolbar">
+              <span data-i18n="screen.visual.toolbar">Konfigurator</span>
+              <span>Session A-17</span>
+            </div>
+            <div class="visual-layout">
+              <div class="control-stack">
+                <button class="choice is-active" type="button" data-i18n="screen.visual.choice1">Rahmen 3 Module</button>
+                <button class="choice" type="button" data-i18n="screen.visual.choice2">Lastschiene</button>
+                <button class="choice" type="button" data-i18n="screen.visual.choice3">Schutzset</button>
+                <button class="choice" type="button" data-i18n="screen.visual.choice4">Service-Kit</button>
+              </div>
+              <div class="product-view" aria-hidden="true">
+                <div class="machine-base"></div>
+                <div class="machine-rail rail-a"></div>
+                <div class="machine-rail rail-b"></div>
+                <div class="machine-module module-a"></div>
+                <div class="machine-module module-b"></div>
+                <div class="machine-module module-c"></div>
+                <div class="machine-leg leg-a"></div>
+                <div class="machine-leg leg-b"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool-block reverse" id="guided-sales" data-reveal>
+          <div class="tool-copy">
+            <span class="tool-number">02</span>
+            <h3 data-i18n="tool.guide.title">Geführte Sales-Gespräche</h3>
+            <p data-i18n="tool.guide.body">
+              Gesprächsleitfäden, die mit Produktlogik verbunden sind. Sales sieht
+              die nächste sinnvolle Frage oder Zubehörchance, ohne das Gespräch in
+              ein Formular zu verwandeln.
+            </p>
+            <ul class="clean-list">
+              <li data-i18n="tool.guide.li1">Discovery-Fragen und passende Zubehör-/Upsell-Chancen zur Variante</li>
+              <li data-i18n="tool.guide.li2">Notizen, Einwände und nächste Schritte strukturiert erfassen</li>
+              <li data-i18n="tool.guide.li3">Wissen erfahrener Agents für das Team nutzbar machen</li>
+            </ul>
+          </div>
+
+          <div class="tool-screen conversation-screen" aria-label="Guided sales conversation interface preview">
+            <div class="screen-toolbar">
+              <span data-i18n="screen.guide.toolbar">Gesprächsleitfaden</span>
+              <span data-i18n="screen.guide.context">Kunden-Workshop</span>
+            </div>
+            <div class="conversation-layout">
+              <div class="call-rail">
+                <span class="call-step is-done" data-i18n="screen.guide.step1">Use Case</span>
+                <span class="call-step is-done" data-i18n="screen.guide.step2">Standortgrenzen</span>
+                <span class="call-step is-live" data-i18n="screen.guide.step3">Optionen</span>
+                <span class="call-step" data-i18n="screen.guide.step4">Freigabe</span>
+              </div>
+              <div class="message-stack">
+                <div class="message">
+                  <strong data-i18n="screen.guide.prompt">Prompt</strong>
+                  <p data-i18n="screen.guide.promptText">Gangbreite prüfen, bevor Seitenschutz hinzugefügt wird.</p>
+                </div>
+                <div class="message muted">
+                  <strong data-i18n="screen.guide.captured">Erfasst</strong>
+                  <p data-i18n="screen.guide.capturedText">Kunde braucht Washdown-Finish und linken Servicezugang.</p>
+                </div>
+                <div class="message">
+                  <strong data-i18n="screen.guide.next">Nächster Schritt</strong>
+                  <p data-i18n="screen.guide.nextText">Zubehörchance: Service-Kit prüfen, wenn Washdown-Finish gewählt ist.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool-block" id="fit-validation" data-reveal>
+          <div class="tool-copy">
+            <span class="tool-number">03</span>
+            <h3 data-i18n="tool.validation.title">Technische Fit-Prüfung</h3>
+            <p data-i18n="tool.validation.body">
+              Technische Regeln werden in verständliche Sales-Signale übersetzt:
+              passt, klären, Freigabe nötig. Sales kann sicher weiterführen, während
+              die technischen Details sauber mitlaufen.
+            </p>
+            <ul class="clean-list">
+              <li data-i18n="tool.validation.li1">Einfache Passungssignale für Sales und Kunde anzeigen</li>
+              <li data-i18n="tool.validation.li2">Offene Punkte und technische Rückfragen sauber sammeln</li>
+              <li data-i18n="tool.validation.li3">Engineering-Details für Angebot, CAD, CRM oder Handoff mitführen</li>
+            </ul>
+          </div>
+
+          <div class="tool-screen validation-screen" aria-label="Technical fit validation interface preview">
+            <div class="screen-toolbar">
+              <span data-i18n="screen.validation.toolbar">Fit-Prüfung</span>
+              <span data-i18n="screen.validation.viable">bereit mit 1 Klärpunkt</span>
+            </div>
+            <div class="validation-grid">
+              <div class="fit-meter">
+                <span data-i18n="screen.validation.clearance">Passt zum Standort</span>
+                <strong data-i18n="screen.validation.pass">Ja</strong>
+              </div>
+              <div class="fit-meter warn">
+                <span data-i18n="screen.validation.load">Noch zu klären</span>
+                <strong data-i18n="screen.validation.review">1 Punkt</strong>
+              </div>
+              <div class="fit-meter">
+                <span data-i18n="screen.validation.finish">Angebotsstatus</span>
+                <strong data-i18n="screen.validation.pass2">Weiter</strong>
+              </div>
+              <div class="fit-row">
+                <span data-i18n="screen.validation.height">Platz vor Ort</span>
+                <b data-i18n="screen.validation.heightValue">ausreichend</b>
+                <em data-i18n="screen.validation.range">Details gespeichert</em>
+              </div>
+              <div class="fit-row">
+                <span data-i18n="screen.validation.access">Servicezugang</span>
+                <b data-i18n="screen.validation.left">links möglich</b>
+                <em data-i18n="screen.validation.matched">für Sales klar</em>
+              </div>
+              <div class="fit-row has-warning">
+                <span data-i18n="screen.validation.peak">Sonderlast</span>
+                <b data-i18n="screen.validation.peakValue">Engineering fragen</b>
+                <em data-i18n="screen.validation.approval">Freigabe nötig</em>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section lab" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-heading compact" data-reveal>
+          <p class="eyebrow" data-i18n="workflow.eyebrow">Live Workflow</p>
+          <h2 id="workflow-title" data-i18n="workflow.title">Eine Kundensituation, mehrere saubere nächste Schritte.</h2>
+          <p data-i18n="workflow.body">
+            Das Tool verhält sich nicht wie eine Broschüre. Es begleitet das Gespräch:
+            jede Antwort verändert, was sinnvoll konfiguriert, gefragt und intern
+            vorbereitet werden kann.
+          </p>
+        </div>
+
+        <div class="lab-shell" data-reveal>
+          <div class="lab-tabs" role="tablist" aria-label="Workflow modes">
+            <button class="lab-tab is-active" type="button" data-mode="configure" data-i18n="workflow.tab.configure">
+              Konfigurieren
+            </button>
+            <button class="lab-tab" type="button" data-mode="guide" data-i18n="workflow.tab.guide">Führen</button>
+            <button class="lab-tab" type="button" data-mode="validate" data-i18n="workflow.tab.validate">
+              Prüfen
+            </button>
+          </div>
+
+          <div class="lab-screen" aria-live="polite">
+            <div class="lab-main">
+              <p class="lab-kicker" data-lab-kicker>Visuelle Konfiguration</p>
+              <h3 data-lab-title>Der Variantenstand ändert sich, während der Kunde zusieht.</h3>
+              <p data-lab-body>
+                Sales ändert Rahmenlänge, Schutz, Servicezugang und Finish, ohne
+                das Gespräch zu verlassen. Regeln entfernen ungültige Kombinationen leise.
+              </p>
+            </div>
+
+            <div class="lab-metrics" aria-label="Workflow metrics">
+              <div>
+                <span data-i18n="workflow.metric.state">Aktueller Stand</span>
+                <strong data-lab-state>Geschützter 3-Modul-Aufbau</strong>
+              </div>
+              <div>
+                <span data-i18n="workflow.metric.risk">Sales-Risiko</span>
+                <strong data-lab-risk>Niedrig</strong>
+              </div>
+              <div>
+                <span data-i18n="workflow.metric.output">Nächster Output</span>
+                <strong data-lab-output>Angebotsentwurf</strong>
+              </div>
+            </div>
+
+            <div class="constraint-panel" aria-label="Live constraint status">
+              <div class="constraint-line is-good">
+                <span></span>
+                <p>Maßlicher Rahmen bestätigt</p>
+              </div>
+              <div class="constraint-line is-good">
+                <span></span>
+                <p>Gewählte Module im Lieferzeitfenster verfügbar</p>
+              </div>
+              <div class="constraint-line is-warn">
+                <span></span>
+                <p>Lastfall braucht technische Freigabe</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section growth" id="growth" aria-labelledby="growth-title">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow" data-i18n="growth.eyebrow">Intern zuerst</p>
+          <h2 id="growth-title" data-i18n="growth.title">Erst interne Klarheit. Dann entscheiden, was Kunden sehen sollten.</h2>
+          <p data-i18n="growth.body">
+            Der erste Schritt ist bewusst intern. Dort wird sichtbar, welche
+            Produktlogik Sales wirklich braucht, welche Kundensituationen
+            wiederkehren und ob eine externe Variante überhaupt sinnvoll ist.
+          </p>
+        </div>
+
+        <div class="growth-path" data-reveal>
+          <article>
+            <span>01</span>
+            <h3 data-i18n="growth.step1.title">Internes Sales-Tool</h3>
+            <p data-i18n="growth.step1.body">
+              Ein kleines Werkzeug für euer Team: erklären, prüfen, strukturieren und wiederkehrende Muster erkennen.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3 data-i18n="growth.step2.title">Reife Kundensituationen</h3>
+            <p data-i18n="growth.step2.body">
+              Nach echten Gesprächen wird sichtbar, welche Teile Kunden selbst sehen oder bedienen sollten.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3 data-i18n="growth.step3.title">Passende externe Variante</h3>
+            <p data-i18n="growth.step3.body">
+              Wenn es sinnvoll ist, entsteht daraus eine Demo, Kundenansicht oder ein öffentlicher Konfigurator.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section sprint" id="sprint" aria-labelledby="sprint-title">
+        <div class="sprint-panel" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="sprint.eyebrow">Einstieg</p>
+            <h2 id="sprint-title" data-i18n="sprint.title">Sales Tool Sprint</h2>
+            <p data-i18n="sprint.body">
+              In 2-4 Wochen entsteht ein erstes internes Tool für einen Produktbereich,
+              eine wiederkehrende Entscheidung oder einen konkreten Sales-Moment.
+            </p>
+          </div>
+
+          <div class="sprint-details">
+            <div>
+              <span data-i18n="sprint.scope.label">Geeignet für</span>
+              <p data-i18n="sprint.scope.value">Konfiguratoren, Fit-Checks, Gesprächsflows, Zubehör-/Upsell-Chancen, Angebotslogik</p>
+            </div>
+            <div>
+              <span data-i18n="sprint.output.label">Output</span>
+              <p data-i18n="sprint.output.value">Nutzbares internes Werkzeug plus klare Empfehlung für den nächsten Schritt</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section outcomes" id="outcomes" aria-labelledby="outcomes-title">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow" data-i18n="outcomes.eyebrow">Was sich verbessert</p>
+          <h2 id="outcomes-title" data-i18n="outcomes.title">Weniger implizites Wissen. Mehr Ruhe im Verkauf.</h2>
+          <p data-i18n="outcomes.body">
+            Das Tool ersetzt keine guten Sales-Leute. Es macht ihre Produktlogik,
+            Routinen und Entscheidungswege sichtbar, damit neue Agents schneller
+            lernen und erfahrene Agents sich stärker auf Kunde und Prozess konzentrieren.
+          </p>
+        </div>
+
+        <div class="outcome-grid" data-reveal>
+          <article>
+            <span>01</span>
+            <h3 data-i18n="outcomes.card1.title">Neue Agents schneller einlernen</h3>
+            <p data-i18n="outcomes.card1.body">
+              Wiederkehrende Fragen, Produktregeln und Gesprächspfade werden direkt im Arbeitsfluss sichtbar.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3 data-i18n="outcomes.card2.title">Erfahrene Sales-Leute entlasten</h3>
+            <p data-i18n="outcomes.card2.body">
+              Weniger Nachschlagen und weniger interne Rückfragen bedeutet mehr Aufmerksamkeit für Kunde und Prozess.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3 data-i18n="outcomes.card3.title">Wissen aus Köpfen holen</h3>
+            <p data-i18n="outcomes.card3.body">
+              Implizite Produktlogik wird in kleine, nutzbare Regeln, Prompts und Prüfschritte übersetzt.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="about-grid" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+          <h2 id="about-title" data-i18n="about.title">Ein kleines Studio für praktische Sales-Infrastruktur.</h2>
+          </div>
+          <div class="about-copy">
+            <p data-i18n="about.body1">
+              Flowline Tools ist bewusst klein und founder-led. Ich arbeite direkt
+              mit Sales und Technik, um Produktlogik, Angebotswege und wiederkehrende
+              Kundensituationen zu verstehen, bevor daraus ein Tool wird.
+            </p>
+            <p data-i18n="about.body2">
+              Das Ziel ist nicht, euer CRM, ERP oder Engineering-System neu zu bauen.
+              Es geht um die Schicht davor: kleine, präzise Werkzeuge, die Sales im
+              Gespräch entlasten und später sauber an bestehende Systeme anschließen können.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing" id="contact" aria-labelledby="contact-title">
+        <div class="closing-inner" data-reveal>
+          <p class="eyebrow" data-i18n="closing.eyebrow">Für technische Sales-Teams</p>
+          <h2 id="contact-title" data-i18n="closing.title">Wenn Produktlogik euren Sales-Prozess ausbremst, starten wir mit einem kleinen Werkzeug.</h2>
+          <p data-i18n="closing.body">
+            Für Hersteller, spezialisierte Händler und Teams, die erklärungsbedürftige
+            Produkte verkaufen: Maschinen, modulare Systeme, MedTech, Ausstattung,
+            technische Komponenten oder alles, wo die richtige Antwort vom Fit abhängt.
+          </p>
+          <a class="button primary" href="mailto:hello@flowline.tools" data-i18n="closing.cta">Erstes Gespräch starten</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Flowline Tools</p>
+      <p data-i18n="footer.text">Interne Sales-Tools für technische Produkte.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
